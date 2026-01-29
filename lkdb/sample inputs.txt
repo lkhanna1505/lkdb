@@ -1,0 +1,12 @@
+sample inputs:
+
+Bhai, kya karna hai?
+> bhai ek db bnao, jiska naam ho, dbz
+Bhai, dbz database ban gaya!
+> bhai ye, dbz mein, name mein, yeh lakshya, rakhna
+Bhai, dbz mein name: lakshya rakh diya!
+> bhai ye, dbz mein, name dekhna
+Bhai, my_db mein name ka value: lakshya
+> bhai, dbz save kr do
+Bhai, dbz save ho gaya!
+> exit
